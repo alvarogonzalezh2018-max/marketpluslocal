@@ -84,16 +84,16 @@ if ($pdo instanceof PDO) {
                         <a class="nav-link" href="../index.php"><i class="bi bi-shop"></i> Catálogo</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="registro.php"><i class="bi bi-people"></i>  Usuarios/Roles</a>
+                        <a class="nav-link" href="registro.php"><i class="bi bi-people"></i> Usuarios/Roles</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="../productos/registrar_producto.php"><i class="bi bi-box-seam"></i> Productos</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="../ventas/consultar_ventas.php"><i class="bi bi-cart-check"></i>  Ventas registradas</a>
+                        <a class="nav-link" href="../ventas/consultar_ventas.php"><i class="bi bi-cart-check"></i> Ventas registradas</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="Clientes.php"><i class="bi bi-person-badge"></i>  Clientes</a>
+                        <a class="nav-link" href="Clientes.php"><i class="bi bi-person-badge"></i>Clientes</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="../ventas/reportes_ventas.php"><i class="bi bi-graph-up"></i>  Reportes</a>
